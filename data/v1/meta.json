@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.1.0",
+  "last_successful_run": "2026-12-01T14:50:55+00:00",
+  "country_count": 190,
+  "source_url": "https://monitor.civicus.org/data/",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "CIVICUS Monitor (https://monitor.civicus.org), reformatted by civicus-api"
+}

@@ -1,0 +1,1522 @@
+[
+  {
+    "country_code": "AFG",
+    "country_name": "Afghanistan",
+    "rating": "Closed",
+    "score": 7.68,
+    "source_url": "https://monitor.civicus.org/country/afghanistan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "AGO",
+    "country_name": "Angola",
+    "rating": "Repressed",
+    "score": 23.97,
+    "source_url": "https://monitor.civicus.org/country/angola/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ALB",
+    "country_name": "Albania",
+    "rating": "Narrowed",
+    "score": 68.21,
+    "source_url": "https://monitor.civicus.org/country/albania/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "AND",
+    "country_name": "Andorra",
+    "rating": "Open",
+    "score": 82.59,
+    "source_url": "https://monitor.civicus.org/country/andorra/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ARE",
+    "country_name": "United Arab Emirates",
+    "rating": "Closed",
+    "score": 9.0,
+    "source_url": "https://monitor.civicus.org/country/united-arab-emirates/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ARG",
+    "country_name": "Argentina",
+    "rating": "Obstructed",
+    "score": 59.3,
+    "source_url": "https://monitor.civicus.org/country/argentina/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ARM",
+    "country_name": "Armenia",
+    "rating": "Narrowed",
+    "score": 66.06,
+    "source_url": "https://monitor.civicus.org/country/armenia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ATG",
+    "country_name": "Antigua and Barbuda",
+    "rating": "Narrowed",
+    "score": 71.12,
+    "source_url": "https://monitor.civicus.org/country/antigua-and-barbuda/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "AUS",
+    "country_name": "Australia",
+    "rating": "Narrowed",
+    "score": 80.48,
+    "source_url": "https://monitor.civicus.org/country/australia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "AUT",
+    "country_name": "Austria",
+    "rating": "Open",
+    "score": 82.83,
+    "source_url": "https://monitor.civicus.org/country/austria/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "AZE",
+    "country_name": "Azerbaijan",
+    "rating": "Closed",
+    "score": 11.95,
+    "source_url": "https://monitor.civicus.org/country/azerbaijan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BDI",
+    "country_name": "Burundi",
+    "rating": "Closed",
+    "score": 12.12,
+    "source_url": "https://monitor.civicus.org/country/burundi/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BEL",
+    "country_name": "Belgium",
+    "rating": "Narrowed",
+    "score": 77.42,
+    "source_url": "https://monitor.civicus.org/country/belgium/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BEN",
+    "country_name": "Benin",
+    "rating": "Obstructed",
+    "score": 48.8,
+    "source_url": "https://monitor.civicus.org/country/benin/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BFA",
+    "country_name": "Burkina Faso",
+    "rating": "Repressed",
+    "score": 25.17,
+    "source_url": "https://monitor.civicus.org/country/burkina-faso/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BGD",
+    "country_name": "Bangladesh",
+    "rating": "Repressed",
+    "score": 29.13,
+    "source_url": "https://monitor.civicus.org/country/bangladesh/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BGR",
+    "country_name": "Bulgaria",
+    "rating": "Narrowed",
+    "score": 65.48,
+    "source_url": "https://monitor.civicus.org/country/bulgaria/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BHR",
+    "country_name": "Bahrain",
+    "rating": "Closed",
+    "score": 16.62,
+    "source_url": "https://monitor.civicus.org/country/bahrain/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BHS",
+    "country_name": "Bahamas",
+    "rating": "Open",
+    "score": 88.0,
+    "source_url": "https://monitor.civicus.org/country/bahamas/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BLR",
+    "country_name": "Belarus",
+    "rating": "Closed",
+    "score": 8.6,
+    "source_url": "https://monitor.civicus.org/country/belarus/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BLZ",
+    "country_name": "Belize",
+    "rating": "Narrowed",
+    "score": 78.5,
+    "source_url": "https://monitor.civicus.org/country/belize/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BOL",
+    "country_name": "Bolivia",
+    "rating": "Obstructed",
+    "score": 50.14,
+    "source_url": "https://monitor.civicus.org/country/bolivia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BRA",
+    "country_name": "Brazil",
+    "rating": "Obstructed",
+    "score": 55.17,
+    "source_url": "https://monitor.civicus.org/country/brazil/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BRB",
+    "country_name": "Barbados",
+    "rating": "Open",
+    "score": 89.85,
+    "source_url": "https://monitor.civicus.org/country/barbados/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BRN",
+    "country_name": "Brunei Darussalam",
+    "rating": "Repressed",
+    "score": 29.58,
+    "source_url": "https://monitor.civicus.org/country/brunei-darussalam/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BTN",
+    "country_name": "Bhutan",
+    "rating": "Obstructed",
+    "score": 50.74,
+    "source_url": "https://monitor.civicus.org/country/bhutan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "BWA",
+    "country_name": "Botswana",
+    "rating": "Narrowed",
+    "score": 72.0,
+    "source_url": "https://monitor.civicus.org/country/botswana/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CAF",
+    "country_name": "Central African Republic",
+    "rating": "Repressed",
+    "score": 34.83,
+    "source_url": "https://monitor.civicus.org/country/central-african-republic/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CAN",
+    "country_name": "Canada",
+    "rating": "Open",
+    "score": 82.0,
+    "source_url": "https://monitor.civicus.org/country/canada/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CHE",
+    "country_name": "Switzerland",
+    "rating": "Narrowed",
+    "score": 78.36,
+    "source_url": "https://monitor.civicus.org/country/switzerland/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CHL",
+    "country_name": "Chile",
+    "rating": "Narrowed",
+    "score": 76.28,
+    "source_url": "https://monitor.civicus.org/country/chile/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CHN",
+    "country_name": "China",
+    "rating": "Closed",
+    "score": 9.67,
+    "source_url": "https://monitor.civicus.org/country/china/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CIV",
+    "country_name": "Côte d'Ivoire",
+    "rating": "Obstructed",
+    "score": 52.96,
+    "source_url": "https://monitor.civicus.org/country/cote-divoire/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CMR",
+    "country_name": "Cameroon",
+    "rating": "Repressed",
+    "score": 22.5,
+    "source_url": "https://monitor.civicus.org/country/cameroon/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "COD",
+    "country_name": "Democratic Republic of the Congo",
+    "rating": "Repressed",
+    "score": 25.62,
+    "source_url": "https://monitor.civicus.org/country/democratic-republic-congo/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "COG",
+    "country_name": "Republic of the Congo",
+    "rating": "Repressed",
+    "score": 28.42,
+    "source_url": "https://monitor.civicus.org/country/republicofthecongo/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "COL",
+    "country_name": "Colombia",
+    "rating": "Repressed",
+    "score": 40.0,
+    "source_url": "https://monitor.civicus.org/country/colombia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "COM",
+    "country_name": "Comoros",
+    "rating": "Obstructed",
+    "score": 56.19,
+    "source_url": "https://monitor.civicus.org/country/comoros/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CRI",
+    "country_name": "Costa Rica",
+    "rating": "Narrowed",
+    "score": 78.06,
+    "source_url": "https://monitor.civicus.org/country/costa-rica/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CUB",
+    "country_name": "Cuba",
+    "rating": "Closed",
+    "score": 13.15,
+    "source_url": "https://monitor.civicus.org/country/cuba/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CYP",
+    "country_name": "Cyprus",
+    "rating": "Narrowed",
+    "score": 75.03,
+    "source_url": "https://monitor.civicus.org/country/cyprus/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "CZE",
+    "country_name": "Czech Republic",
+    "rating": "Open",
+    "score": 86.85,
+    "source_url": "https://monitor.civicus.org/country/czech-republic/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DEU",
+    "country_name": "Germany",
+    "rating": "Obstructed",
+    "score": 60.25,
+    "source_url": "https://monitor.civicus.org/country/germany/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DJI",
+    "country_name": "Djibouti",
+    "rating": "Closed",
+    "score": 12.48,
+    "source_url": "https://monitor.civicus.org/country/djibouti/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DMA",
+    "country_name": "Dominica",
+    "rating": "Narrowed",
+    "score": 70.09,
+    "source_url": "https://monitor.civicus.org/country/dominica/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DNK",
+    "country_name": "Denmark",
+    "rating": "Open",
+    "score": 88.67,
+    "source_url": "https://monitor.civicus.org/country/denmark/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DOM",
+    "country_name": "Dominican Republic",
+    "rating": "Narrowed",
+    "score": 73.95,
+    "source_url": "https://monitor.civicus.org/country/dominican-republic/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "DZA",
+    "country_name": "Algeria",
+    "rating": "Repressed",
+    "score": 26.86,
+    "source_url": "https://monitor.civicus.org/country/algeria/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ECU",
+    "country_name": "Ecuador",
+    "rating": "Obstructed",
+    "score": 46.73,
+    "source_url": "https://monitor.civicus.org/country/ecuador/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "EGY",
+    "country_name": "Egypt",
+    "rating": "Closed",
+    "score": 17.83,
+    "source_url": "https://monitor.civicus.org/country/egypt/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ERI",
+    "country_name": "Eritrea",
+    "rating": "Closed",
+    "score": 4.0,
+    "source_url": "https://monitor.civicus.org/country/eritrea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ESP",
+    "country_name": "Spain",
+    "rating": "Narrowed",
+    "score": 67.73,
+    "source_url": "https://monitor.civicus.org/country/spain/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "EST",
+    "country_name": "Estonia",
+    "rating": "Open",
+    "score": 95.81,
+    "source_url": "https://monitor.civicus.org/country/estonia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ETH",
+    "country_name": "Ethiopia",
+    "rating": "Closed",
+    "score": 20.49,
+    "source_url": "https://monitor.civicus.org/country/ethiopia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "FIN",
+    "country_name": "Finland",
+    "rating": "Open",
+    "score": 88.92,
+    "source_url": "https://monitor.civicus.org/country/finland/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "FJI",
+    "country_name": "Fiji",
+    "rating": "Narrowed",
+    "score": 64.7,
+    "source_url": "https://monitor.civicus.org/country/fiji/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "FRA",
+    "country_name": "France",
+    "rating": "Obstructed",
+    "score": 60.42,
+    "source_url": "https://monitor.civicus.org/country/france/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "FSM",
+    "country_name": "Micronesia",
+    "rating": "Open",
+    "score": 89.68,
+    "source_url": "https://monitor.civicus.org/country/micronesia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GAB",
+    "country_name": "Gabon",
+    "rating": "Obstructed",
+    "score": 53.84,
+    "source_url": "https://monitor.civicus.org/country/gabon/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GBR",
+    "country_name": "United Kingdom",
+    "rating": "Obstructed",
+    "score": 59.5,
+    "source_url": "https://monitor.civicus.org/country/united-kingdom/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GEO",
+    "country_name": "Georgia",
+    "rating": "Repressed",
+    "score": 34.29,
+    "source_url": "https://monitor.civicus.org/country/georgia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GHA",
+    "country_name": "Ghana",
+    "rating": "Obstructed",
+    "score": 60.28,
+    "source_url": "https://monitor.civicus.org/country/ghana/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GIN",
+    "country_name": "Guinea",
+    "rating": "Repressed",
+    "score": 28.71,
+    "source_url": "https://monitor.civicus.org/country/guinea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GMB",
+    "country_name": "Gambia",
+    "rating": "Obstructed",
+    "score": 46.68,
+    "source_url": "https://monitor.civicus.org/country/gambia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GNQ",
+    "country_name": "Equatorial Guinea",
+    "rating": "Closed",
+    "score": 14.82,
+    "source_url": "https://monitor.civicus.org/country/equatorial-guinea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GRC",
+    "country_name": "Greece",
+    "rating": "Obstructed",
+    "score": 51.18,
+    "source_url": "https://monitor.civicus.org/country/greece/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GRD",
+    "country_name": "Grenada",
+    "rating": "Open",
+    "score": 89.0,
+    "source_url": "https://monitor.civicus.org/country/grenada/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GTM",
+    "country_name": "Guatemala",
+    "rating": "Repressed",
+    "score": 40.31,
+    "source_url": "https://monitor.civicus.org/country/guatemala/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "GUY",
+    "country_name": "Guyana",
+    "rating": "Narrowed",
+    "score": 70.51,
+    "source_url": "https://monitor.civicus.org/country/guyana/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "HKG",
+    "country_name": "Hong Kong",
+    "rating": "Closed",
+    "score": 15.86,
+    "source_url": "https://monitor.civicus.org/country/hong-kong/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "HND",
+    "country_name": "Honduras",
+    "rating": "Repressed",
+    "score": 38.03,
+    "source_url": "https://monitor.civicus.org/country/honduras/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "HRV",
+    "country_name": "Croatia",
+    "rating": "Narrowed",
+    "score": 70.83,
+    "source_url": "https://monitor.civicus.org/country/croatia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "HTI",
+    "country_name": "Haiti",
+    "rating": "Repressed",
+    "score": 34.24,
+    "source_url": "https://monitor.civicus.org/country/haiti/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "HUN",
+    "country_name": "Hungary",
+    "rating": "Obstructed",
+    "score": 46.0,
+    "source_url": "https://monitor.civicus.org/country/hungary/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "IDN",
+    "country_name": "Indonesia",
+    "rating": "Obstructed",
+    "score": 42.28,
+    "source_url": "https://monitor.civicus.org/country/indonesia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "IND",
+    "country_name": "India",
+    "rating": "Repressed",
+    "score": 30.0,
+    "source_url": "https://monitor.civicus.org/country/india/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "IRL",
+    "country_name": "Ireland",
+    "rating": "Open",
+    "score": 89.31,
+    "source_url": "https://monitor.civicus.org/country/ireland/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "IRN",
+    "country_name": "Iran",
+    "rating": "Closed",
+    "score": 8.74,
+    "source_url": "https://monitor.civicus.org/country/iran/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "IRQ",
+    "country_name": "Iraq",
+    "rating": "Closed",
+    "score": 17.59,
+    "source_url": "https://monitor.civicus.org/country/iraq/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ISL",
+    "country_name": "Iceland",
+    "rating": "Open",
+    "score": 85.5,
+    "source_url": "https://monitor.civicus.org/country/iceland/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ISR",
+    "country_name": "Israel",
+    "rating": "Repressed",
+    "score": 39.32,
+    "source_url": "https://monitor.civicus.org/country/israel/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ITA",
+    "country_name": "Italy",
+    "rating": "Obstructed",
+    "score": 60.0,
+    "source_url": "https://monitor.civicus.org/country/italy/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "JAM",
+    "country_name": "Jamaica",
+    "rating": "Open",
+    "score": 83.94,
+    "source_url": "https://monitor.civicus.org/country/jamaica/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "JOR",
+    "country_name": "Jordan",
+    "rating": "Repressed",
+    "score": 31.0,
+    "source_url": "https://monitor.civicus.org/country/jordan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "JPN",
+    "country_name": "Japan",
+    "rating": "Open",
+    "score": 87.72,
+    "source_url": "https://monitor.civicus.org/country/japan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KAZ",
+    "country_name": "Kazakhstan",
+    "rating": "Repressed",
+    "score": 30.48,
+    "source_url": "https://monitor.civicus.org/country/kazakhstan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KEN",
+    "country_name": "Kenya",
+    "rating": "Repressed",
+    "score": 31.14,
+    "source_url": "https://monitor.civicus.org/country/kenya/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KGZ",
+    "country_name": "Kyrgyzstan",
+    "rating": "Repressed",
+    "score": 32.19,
+    "source_url": "https://monitor.civicus.org/country/kyrgyzstan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KHM",
+    "country_name": "Cambodia",
+    "rating": "Repressed",
+    "score": 27.02,
+    "source_url": "https://monitor.civicus.org/country/cambodia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KIR",
+    "country_name": "Kiribati",
+    "rating": "Open",
+    "score": 100.0,
+    "source_url": "https://monitor.civicus.org/country/kiribati/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KOR",
+    "country_name": "South Korea",
+    "rating": "Narrowed",
+    "score": 72.93,
+    "source_url": "https://monitor.civicus.org/country/south-korea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "KWT",
+    "country_name": "Kuwait",
+    "rating": "Repressed",
+    "score": 27.97,
+    "source_url": "https://monitor.civicus.org/country/kuwait/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LAO",
+    "country_name": "Laos",
+    "rating": "Closed",
+    "score": 5.42,
+    "source_url": "https://monitor.civicus.org/country/laos/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LBN",
+    "country_name": "Lebanon",
+    "rating": "Obstructed",
+    "score": 50.0,
+    "source_url": "https://monitor.civicus.org/country/lebanon/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LBR",
+    "country_name": "Liberia",
+    "rating": "Obstructed",
+    "score": 54.84,
+    "source_url": "https://monitor.civicus.org/country/liberia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LBY",
+    "country_name": "Libya",
+    "rating": "Repressed",
+    "score": 27.0,
+    "source_url": "https://monitor.civicus.org/country/libya/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LCA",
+    "country_name": "Saint Lucia",
+    "rating": "Open",
+    "score": 81.43,
+    "source_url": "https://monitor.civicus.org/country/saint-lucia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LIE",
+    "country_name": "Liechtenstein",
+    "rating": "Open",
+    "score": 91.58,
+    "source_url": "https://monitor.civicus.org/country/liechtenstein/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LKA",
+    "country_name": "Sri Lanka",
+    "rating": "Repressed",
+    "score": 40.29,
+    "source_url": "https://monitor.civicus.org/country/sri-lanka/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LSO",
+    "country_name": "Lesotho",
+    "rating": "Obstructed",
+    "score": 59.67,
+    "source_url": "https://monitor.civicus.org/country/lesotho/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LTU",
+    "country_name": "Lithuania",
+    "rating": "Open",
+    "score": 85.1,
+    "source_url": "https://monitor.civicus.org/country/lithuania/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LUX",
+    "country_name": "Luxembourg",
+    "rating": "Open",
+    "score": 93.68,
+    "source_url": "https://monitor.civicus.org/country/luxembourg/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "LVA",
+    "country_name": "Latvia",
+    "rating": "Open",
+    "score": 85.58,
+    "source_url": "https://monitor.civicus.org/country/latvia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MAR",
+    "country_name": "Morocco",
+    "rating": "Obstructed",
+    "score": 41.65,
+    "source_url": "https://monitor.civicus.org/country/morocco/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MCO",
+    "country_name": "Monaco",
+    "rating": "Open",
+    "score": 87.62,
+    "source_url": "https://monitor.civicus.org/country/monaco/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MDA",
+    "country_name": "Moldova",
+    "rating": "Narrowed",
+    "score": 72.08,
+    "source_url": "https://monitor.civicus.org/country/moldova/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MDG",
+    "country_name": "Madagascar",
+    "rating": "Repressed",
+    "score": 34.85,
+    "source_url": "https://monitor.civicus.org/country/madagascar/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MDV",
+    "country_name": "Maldives",
+    "rating": "Obstructed",
+    "score": 50.18,
+    "source_url": "https://monitor.civicus.org/country/maldives/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MEX",
+    "country_name": "Mexico",
+    "rating": "Repressed",
+    "score": 40.01,
+    "source_url": "https://monitor.civicus.org/country/mexico/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MHL",
+    "country_name": "Marshall Islands",
+    "rating": "Open",
+    "score": 89.68,
+    "source_url": "https://monitor.civicus.org/country/marshall-islands/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MKD",
+    "country_name": "North Macedonia",
+    "rating": "Narrowed",
+    "score": 69.17,
+    "source_url": "https://monitor.civicus.org/country/macedonia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MLI",
+    "country_name": "Mali",
+    "rating": "Repressed",
+    "score": 26.39,
+    "source_url": "https://monitor.civicus.org/country/mali/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MLT",
+    "country_name": "Malta",
+    "rating": "Narrowed",
+    "score": 77.99,
+    "source_url": "https://monitor.civicus.org/country/malta/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MMR",
+    "country_name": "Myanmar",
+    "rating": "Closed",
+    "score": 10.09,
+    "source_url": "https://monitor.civicus.org/country/myanmar/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MNE",
+    "country_name": "Montenegro",
+    "rating": "Narrowed",
+    "score": 76.59,
+    "source_url": "https://monitor.civicus.org/country/montenegro/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MNG",
+    "country_name": "Mongolia",
+    "rating": "Obstructed",
+    "score": 59.33,
+    "source_url": "https://monitor.civicus.org/country/mongolia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MOZ",
+    "country_name": "Mozambique",
+    "rating": "Repressed",
+    "score": 27.28,
+    "source_url": "https://monitor.civicus.org/country/mozambique/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MRT",
+    "country_name": "Mauritania",
+    "rating": "Obstructed",
+    "score": 43.64,
+    "source_url": "https://monitor.civicus.org/country/mauritania/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MUS",
+    "country_name": "Mauritius",
+    "rating": "Narrowed",
+    "score": 77.14,
+    "source_url": "https://monitor.civicus.org/country/mauritius/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MWI",
+    "country_name": "Malawi",
+    "rating": "Obstructed",
+    "score": 49.78,
+    "source_url": "https://monitor.civicus.org/country/malawi/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "MYS",
+    "country_name": "Malaysia",
+    "rating": "Obstructed",
+    "score": 49.74,
+    "source_url": "https://monitor.civicus.org/country/malaysia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NAM",
+    "country_name": "Namibia",
+    "rating": "Narrowed",
+    "score": 80.15,
+    "source_url": "https://monitor.civicus.org/country/namibia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NER",
+    "country_name": "Niger",
+    "rating": "Repressed",
+    "score": 31.66,
+    "source_url": "https://monitor.civicus.org/country/niger/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NGA",
+    "country_name": "Nigeria",
+    "rating": "Repressed",
+    "score": 36.23,
+    "source_url": "https://monitor.civicus.org/country/nigeria/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NIC",
+    "country_name": "Nicaragua",
+    "rating": "Closed",
+    "score": 5.0,
+    "source_url": "https://monitor.civicus.org/country/nicaragua/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NLD",
+    "country_name": "Netherlands",
+    "rating": "Narrowed",
+    "score": 75.29,
+    "source_url": "https://monitor.civicus.org/country/netherlands/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NOR",
+    "country_name": "Norway",
+    "rating": "Open",
+    "score": 98.1,
+    "source_url": "https://monitor.civicus.org/country/norway/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NPL",
+    "country_name": "Nepal",
+    "rating": "Obstructed",
+    "score": 47.55,
+    "source_url": "https://monitor.civicus.org/country/nepal/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NRU",
+    "country_name": "Nauru",
+    "rating": "Obstructed",
+    "score": 60.0,
+    "source_url": "https://monitor.civicus.org/country/nauru/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "NZL",
+    "country_name": "New Zealand",
+    "rating": "Open",
+    "score": 92.24,
+    "source_url": "https://monitor.civicus.org/country/new-zealand/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "OMN",
+    "country_name": "Oman",
+    "rating": "Closed",
+    "score": 19.46,
+    "source_url": "https://monitor.civicus.org/country/oman/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PAK",
+    "country_name": "Pakistan",
+    "rating": "Repressed",
+    "score": 24.4,
+    "source_url": "https://monitor.civicus.org/country/pakistan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PAN",
+    "country_name": "Panama",
+    "rating": "Narrowed",
+    "score": 73.2,
+    "source_url": "https://monitor.civicus.org/country/panama/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PER",
+    "country_name": "Peru",
+    "rating": "Repressed",
+    "score": 39.75,
+    "source_url": "https://monitor.civicus.org/country/peru/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PHL",
+    "country_name": "Philippines",
+    "rating": "Repressed",
+    "score": 37.83,
+    "source_url": "https://monitor.civicus.org/country/philippines/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PLW",
+    "country_name": "Palau",
+    "rating": "Open",
+    "score": 89.68,
+    "source_url": "https://monitor.civicus.org/country/palau/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PNG",
+    "country_name": "Papua New Guinea",
+    "rating": "Obstructed",
+    "score": 53.51,
+    "source_url": "https://monitor.civicus.org/country/papua-new-guinea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "POL",
+    "country_name": "Poland",
+    "rating": "Narrowed",
+    "score": 69.0,
+    "source_url": "https://monitor.civicus.org/country/poland/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PRK",
+    "country_name": "North Korea",
+    "rating": "Closed",
+    "score": 2.17,
+    "source_url": "https://monitor.civicus.org/country/north-korea/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PRT",
+    "country_name": "Portugal",
+    "rating": "Open",
+    "score": 81.0,
+    "source_url": "https://monitor.civicus.org/country/portugal/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "PRY",
+    "country_name": "Paraguay",
+    "rating": "Obstructed",
+    "score": 51.62,
+    "source_url": "https://monitor.civicus.org/country/paraguay/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "QAT",
+    "country_name": "Qatar",
+    "rating": "Repressed",
+    "score": 21.1,
+    "source_url": "https://monitor.civicus.org/country/qatar/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ROU",
+    "country_name": "Romania",
+    "rating": "Narrowed",
+    "score": 61.24,
+    "source_url": "https://monitor.civicus.org/country/romania/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "RUS",
+    "country_name": "Russia",
+    "rating": "Closed",
+    "score": 12.91,
+    "source_url": "https://monitor.civicus.org/country/russia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "RWA",
+    "country_name": "Rwanda",
+    "rating": "Repressed",
+    "score": 24.96,
+    "source_url": "https://monitor.civicus.org/country/rwanda/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SAU",
+    "country_name": "Saudi Arabia",
+    "rating": "Closed",
+    "score": 4.69,
+    "source_url": "https://monitor.civicus.org/country/saudi-arabia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SDN",
+    "country_name": "Sudan",
+    "rating": "Closed",
+    "score": 9.03,
+    "source_url": "https://monitor.civicus.org/country/sudan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SEN",
+    "country_name": "Senegal",
+    "rating": "Obstructed",
+    "score": 46.91,
+    "source_url": "https://monitor.civicus.org/country/senegal/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SGP",
+    "country_name": "Singapore",
+    "rating": "Repressed",
+    "score": 30.49,
+    "source_url": "https://monitor.civicus.org/country/singapore/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SLB",
+    "country_name": "Solomon Islands",
+    "rating": "Narrowed",
+    "score": 69.0,
+    "source_url": "https://monitor.civicus.org/country/solomon-islands/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SLE",
+    "country_name": "Sierra Leone",
+    "rating": "Obstructed",
+    "score": 44.22,
+    "source_url": "https://monitor.civicus.org/country/sierra-leone/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SLV",
+    "country_name": "El Salvador",
+    "rating": "Repressed",
+    "score": 35.15,
+    "source_url": "https://monitor.civicus.org/country/el-salvador/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SMR",
+    "country_name": "San Marino",
+    "rating": "Open",
+    "score": 93.81,
+    "source_url": "https://monitor.civicus.org/country/san-marino/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SOM",
+    "country_name": "Somalia",
+    "rating": "Repressed",
+    "score": 28.18,
+    "source_url": "https://monitor.civicus.org/country/somalia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SRB",
+    "country_name": "Serbia",
+    "rating": "Repressed",
+    "score": 38.15,
+    "source_url": "https://monitor.civicus.org/country/serbia/",
+    "last_updated": "2026-09-01T04:02:36+00:00"
+  },
+  {
+    "country_code": "SSD",
+    "country_name": "South Sudan",
+    "rating": "Repressed",
+    "score": 21.0,
+    "source_url": "https://monitor.civicus.org/country/south-sudan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "STP",
+    "country_name": "Sao Tome and Principe",
+    "rating": "Open",
+    "score": 88.2,
+    "source_url": "https://monitor.civicus.org/country/sao-tome-and-principe/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SUR",
+    "country_name": "Suriname",
+    "rating": "Narrowed",
+    "score": 80.0,
+    "source_url": "https://monitor.civicus.org/country/suriname/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SVK",
+    "country_name": "Slovakia",
+    "rating": "Narrowed",
+    "score": 67.15,
+    "source_url": "https://monitor.civicus.org/country/slovakia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SVN",
+    "country_name": "Slovenia",
+    "rating": "Open",
+    "score": 85.06,
+    "source_url": "https://monitor.civicus.org/country/slovenia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SWE",
+    "country_name": "Sweden",
+    "rating": "Open",
+    "score": 81.0,
+    "source_url": "https://monitor.civicus.org/country/sweden/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SWZ",
+    "country_name": "Eswatini",
+    "rating": "Closed",
+    "score": 15.43,
+    "source_url": "https://monitor.civicus.org/country/eswatini/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SYC",
+    "country_name": "Seychelles",
+    "rating": "Narrowed",
+    "score": 80.0,
+    "source_url": "https://monitor.civicus.org/country/seychelles/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "SYR",
+    "country_name": "Syria",
+    "rating": "Closed",
+    "score": 6.26,
+    "source_url": "https://monitor.civicus.org/country/syria/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TCD",
+    "country_name": "Chad",
+    "rating": "Repressed",
+    "score": 30.75,
+    "source_url": "https://monitor.civicus.org/country/chad/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TGO",
+    "country_name": "Togo",
+    "rating": "Repressed",
+    "score": 29.29,
+    "source_url": "https://monitor.civicus.org/country/togo/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "THA",
+    "country_name": "Thailand",
+    "rating": "Repressed",
+    "score": 34.24,
+    "source_url": "https://monitor.civicus.org/country/thailand/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TJK",
+    "country_name": "Tajikistan",
+    "rating": "Closed",
+    "score": 9.95,
+    "source_url": "https://monitor.civicus.org/country/tajikistan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TKM",
+    "country_name": "Turkmenistan",
+    "rating": "Closed",
+    "score": 4.42,
+    "source_url": "https://monitor.civicus.org/country/turkmenistan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TLS",
+    "country_name": "Timor-Leste",
+    "rating": "Narrowed",
+    "score": 71.97,
+    "source_url": "https://monitor.civicus.org/country/timor-leste/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TON",
+    "country_name": "Tonga",
+    "rating": "Narrowed",
+    "score": 80.03,
+    "source_url": "https://monitor.civicus.org/country/tonga/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TTO",
+    "country_name": "Trinidad and Tobago",
+    "rating": "Open",
+    "score": 83.96,
+    "source_url": "https://monitor.civicus.org/country/trinidad-and-tobago/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TUN",
+    "country_name": "Tunisia",
+    "rating": "Repressed",
+    "score": 33.85,
+    "source_url": "https://monitor.civicus.org/country/tunisia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TUV",
+    "country_name": "Tuvalu",
+    "rating": "Open",
+    "score": 87.62,
+    "source_url": "https://monitor.civicus.org/country/tuvalu/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TWN",
+    "country_name": "Taiwan",
+    "rating": "Open",
+    "score": 87.92,
+    "source_url": "https://monitor.civicus.org/country/taiwan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "TZA",
+    "country_name": "Tanzania",
+    "rating": "Repressed",
+    "score": 26.23,
+    "source_url": "https://monitor.civicus.org/country/tanzania/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "UGA",
+    "country_name": "Uganda",
+    "rating": "Repressed",
+    "score": 27.97,
+    "source_url": "https://monitor.civicus.org/country/uganda/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "UKR",
+    "country_name": "Ukraine",
+    "rating": "Obstructed",
+    "score": 52.4,
+    "source_url": "https://monitor.civicus.org/country/ukraine/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "URY",
+    "country_name": "Uruguay",
+    "rating": "Open",
+    "score": 84.46,
+    "source_url": "https://monitor.civicus.org/country/uruguay/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "USA",
+    "country_name": "United States of America",
+    "rating": "Obstructed",
+    "score": 56.4,
+    "source_url": "https://monitor.civicus.org/country/united-states-america/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "UZB",
+    "country_name": "Uzbekistan",
+    "rating": "Closed",
+    "score": 17.96,
+    "source_url": "https://monitor.civicus.org/country/uzbekistan/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "VEN",
+    "country_name": "Venezuela",
+    "rating": "Closed",
+    "score": 14.24,
+    "source_url": "https://monitor.civicus.org/country/venezuela/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "VNM",
+    "country_name": "Vietnam",
+    "rating": "Closed",
+    "score": 13.1,
+    "source_url": "https://monitor.civicus.org/country/vietnam/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "VUT",
+    "country_name": "Vanuatu",
+    "rating": "Narrowed",
+    "score": 68.54,
+    "source_url": "https://monitor.civicus.org/country/vanuatu/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "WSM",
+    "country_name": "Samoa",
+    "rating": "Open",
+    "score": 81.0,
+    "source_url": "https://monitor.civicus.org/country/samoa/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "XKX",
+    "country_name": "Kosovo",
+    "rating": "Narrowed",
+    "score": 67.0,
+    "source_url": "https://monitor.civicus.org/country/kosovo/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "YEM",
+    "country_name": "Yemen",
+    "rating": "Closed",
+    "score": 13.11,
+    "source_url": "https://monitor.civicus.org/country/yemen/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ZAF",
+    "country_name": "South Africa",
+    "rating": "Obstructed",
+    "score": 59.79,
+    "source_url": "https://monitor.civicus.org/country/south-africa/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ZMB",
+    "country_name": "Zambia",
+    "rating": "Obstructed",
+    "score": 53.25,
+    "source_url": "https://monitor.civicus.org/country/zambia/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  },
+  {
+    "country_code": "ZWE",
+    "country_name": "Zimbabwe",
+    "rating": "Repressed",
+    "score": 28.48,
+    "source_url": "https://monitor.civicus.org/country/zimbabwe/",
+    "last_updated": "2026-08-19T21:27:16+00:00"
+  }
+]

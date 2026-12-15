@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ChristianCrivelli/civicus-api/main/data/v1/schema.json",
+  "title": "CIVICUS Flat-File API — v1 schema",
+  "description": "Machine-readable schema for every endpoint under data/v1/. See data/v1/meta.json for the schema_version the current dataset conforms to, and README.md for endpoint documentation. Bumping this file (and schema_version) without breaking these shapes is how a future v2 would be introduced without disrupting existing v1 consumers.",
+  "$defs": {
+    "countryRating": {
+      "title": "CountryRating",
+      "description": "A single country's civic-space rating. This is both the shape of each element of global.json and the full content of countries/{ISO3}.json.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country_code",
+        "country_name",
+        "rating",
+        "score",
+        "source_url",
+        "last_updated"
+      ],
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 3166-1 alpha-3 country code."
+        },
+        "country_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Country name as published by CIVICUS Monitor."
+        },
+        "rating": {
+          "type": "string",
+          "enum": ["Closed", "Repressed", "Obstructed", "Narrowed", "Open"],
+          "description": "CIVICUS civic-space category, from most to least restricted."
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "CIVICUS civic-space score."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Canonical CIVICUS Monitor country page this record was extracted from."
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of the last run in which this country's rating or score changed."
+        }
+      }
+    },
+    "historyEntry": {
+      "title": "HistoryEntry",
+      "description": "One changelog entry in history/{ISO3}.json, recorded whenever a country's rating or score changes.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "changed_at",
+        "rating",
+        "score",
+        "previous_rating",
+        "previous_score",
+        "source_url"
+      ],
+      "properties": {
+        "changed_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of the run that recorded this change."
+        },
+        "rating": {
+          "type": "string",
+          "enum": ["Closed", "Repressed", "Obstructed", "Narrowed", "Open"]
+        },
+        "score": { "type": "number" },
+        "previous_rating": {
+          "type": ["string", "null"],
+          "enum": ["Closed", "Repressed", "Obstructed", "Narrowed", "Open", null],
+          "description": "Null when this is the country's first appearance in the dataset, not a real transition."
+        },
+        "previous_score": { "type": ["number", "null"] },
+        "source_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "recentEntry": {
+      "title": "RecentEntry",
+      "description": "One entry in history/recent.json — a historyEntry plus the country_code it belongs to, since entries here are pulled out of their per-country file.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country_code",
+        "changed_at",
+        "rating",
+        "score",
+        "previous_rating",
+        "previous_score",
+        "source_url"
+      ],
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 3166-1 alpha-3 country code this change belongs to."
+        },
+        "changed_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 timestamp of the run that recorded this change."
+        },
+        "rating": {
+          "type": "string",
+          "enum": ["Closed", "Repressed", "Obstructed", "Narrowed", "Open"]
+        },
+        "score": { "type": "number" },
+        "previous_rating": {
+          "type": ["string", "null"],
+          "enum": ["Closed", "Repressed", "Obstructed", "Narrowed", "Open", null],
+          "description": "Null when this is the country's first appearance in the dataset, not a real transition."
+        },
+        "previous_score": { "type": ["number", "null"] },
+        "source_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "meta": {
+      "title": "Meta",
+      "description": "Dataset-level metadata, published at data/v1/meta.json.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "last_successful_run", "country_count", "source_url", "license", "license_url", "attribution"],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "description": "Version of this schema the current dataset conforms to."
+        },
+        "last_successful_run": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC timestamp of the most recent successful extraction run, regardless of whether any data actually changed. Use this to detect a stalled pipeline."
+        },
+        "country_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of countries in the current dataset."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Page the ratings are extracted from."
+        },
+        "license": {
+          "type": "string",
+          "const": "CC-BY-SA-4.0",
+          "description": "SPDX identifier of the licence covering everything under data/v1/."
+        },
+        "license_url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Full text of the data licence."
+        },
+        "attribution": {
+          "type": "string",
+          "description": "Credit line consumers should display when reusing the data."
+        }
+      }
+    }
+  },
+  "oneOf": [
+    { "title": "global.json", "type": "array", "items": { "$ref": "#/$defs/countryRating" } },
+    { "title": "countries/{ISO3}.json", "$ref": "#/$defs/countryRating" },
+    {
+      "title": "history/{ISO3}.json",
+      "type": "array",
+      "items": { "$ref": "#/$defs/historyEntry" }
+    },
+    {
+      "title": "history/recent.json",
+      "type": "array",
+      "items": { "$ref": "#/$defs/recentEntry" }
+    },
+    { "title": "meta.json", "$ref": "#/$defs/meta" }
+  ]
+}
